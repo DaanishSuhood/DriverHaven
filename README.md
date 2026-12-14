@@ -150,4 +150,4 @@ Bug reports, ideas and pull requests are welcome. Please open an issue first for
 
 ## License
 
-DriverHaven is released under the [MIT License](LICENSE).
+DriverHaven is released under the [MIT License](LICENSE). The released exe also contains the .NET runtime and libraries under their own licences (MIT and Apache 2.0); see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).

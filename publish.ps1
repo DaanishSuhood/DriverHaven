@@ -3,6 +3,7 @@
 #                                    artifacts\installer\DriverHaven-Setup-<version>.exe (Inno Setup installer)
 #   .\publish.ps1 -SkipInstaller  -> only the .exe
 # Either way it also writes artifacts\SHA256SUMS.txt, to publish with the release.
+# Attach THIRD-PARTY-NOTICES.txt (repo root) to every release too: the portable exe has no other copy.
 # Trimming stays off: the Windows Update code uses COM through `dynamic`, which trimming breaks.
 # ContinuousIntegrationBuild records source paths as /_/... so the build machine's folders don't end up in the exe.
 param(

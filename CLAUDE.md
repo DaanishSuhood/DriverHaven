@@ -52,7 +52,9 @@ CommunityToolkit.Mvvm, Microsoft DI and Serilog. `DriverUpdater.sln`: `src/Drive
   the README and csproj say. Don't rename the code. The user-facing name lives only in `ProductInfo.Name` and the App
   csproj's `AssemblyName`/`Product`. `ProductInfo.Name` also names the ProgramData folder, restore points and the
   Windows Update `ClientApplicationID` shown in Update history, so changing it splits all three.
-- MIT licence (`LICENSE`).
+- MIT licence (`LICENSE`). The self-contained exe bundles .NET, WPF and the NuGet packages, so
+  `THIRD-PARTY-NOTICES.txt` lists them with their licence texts; the installer copies it and `LICENSE.txt`, and
+  every release attaches it. Update its versions table when packages or the .NET version change.
 - No in-app updater: users get the setup or portable exe from GitHub releases.
 - Hiding an update sets `IsHidden` in Windows Update itself, so Windows stops offering it too.
 - Logs (`%ProgramData%\DriverHaven\Logs`, daily, 14 kept) record every command and HRESULT; the README sends users
